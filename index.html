@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#75333f">
+<title>Kerala Wedding Invitation</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&family=Great+Vibes&display=swap');
+
+:root{
+  --ivory:#fbf4eb;
+  --rose:#d58b91;
+  --maroon:#75333f;
+  --maroon-dark:#4e2029;
+  --gold:#bd8b4d;
+  --ink:#382c2d;
+  --muted:#806c6d;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ivory);
+  color:var(--ink);
+  font-family:"Cormorant Garamond",serif;
+  overflow-x:hidden;
+}
+
+#opening{
+  position:fixed;
+  inset:0;
+  z-index:99999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:
+    radial-gradient(circle at 50% 40%,rgba(255,255,255,.9),transparent 45%),
+    linear-gradient(145deg,#fff8f0,#f1ddd4);
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+  transition:opacity .9s ease, visibility .9s ease;
+}
+
+#opening.opened{
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+}
+
+.opening-scene{
+  width:min(90%,620px);
+  padding:30px;
+}
+
+.mini-flower{
+  color:var(--gold);
+  font-size:34px;
+  margin-bottom:22px;
+}
+
+.opening-kicker{
+  font:500 9px "DM Sans",sans-serif;
+  text-transform:uppercase;
+  letter-spacing:4px;
+  color:var(--maroon);
+}
+
+.opening-script{
+  font:400 clamp(58px,14vw,108px)/.9 "Great Vibes",cursive;
+  color:var(--maroon);
+  margin:24px 0 18px;
+}
+
+.opening-copy{
+  font-size:20px;
+  line-height:1.6;
+  color:var(--muted);
+}
+
+.opening-date{
+  margin-top:26px;
+  font:500 9px "DM Sans",sans-serif;
+  letter-spacing:4px;
+  color:var(--gold);
+}
+
+#enterInvitation{
+  margin-top:35px;
+  padding:14px 30px;
+  border:1px solid var(--gold);
+  background:transparent;
+  color:var(--maroon);
+  cursor:pointer;
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font:500 9px "DM Sans",sans-serif;
+}
+
+#enterInvitation:active{
+  transform:scale(.97);
+}
+
+#petals{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:9000;
+  overflow:hidden;
+}
+
+.petal{
+  position:absolute;
+  top:-30px;
+  width:11px;
+  height:16px;
+  border-radius:70% 30% 70% 30%;
+  background:var(--rose);
+  opacity:.65;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  to{
+    transform:translate3d(40px,110vh,0) rotate(360deg);
+  }
+}
+
+section{position:relative}
+.container{width:min(1080px,90%);margin:auto}
+
+.eyebrow{
+  font:500 9px "DM Sans",sans-serif;
+  text-transform:uppercase;
+  letter-spacing:4px;
+  color:var(--gold);
+}
+
+.title{
+  color:var(--maroon);
+  font-weight:500;
+  font-size:clamp(42px,8vw,78px);
+  line-height:.95;
+}
+
+.gold-rule{
+  width:80px;
+  height:1px;
+  background:var(--gold);
+  margin:25px auto;
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  overflow:hidden;
+  background:
+    linear-gradient(rgba(255,247,238,.5),rgba(255,247,238,.85)),
+    linear-gradient(180deg,#f8eee7,#f1d8cb 58%,#d9b5a1);
+}
+
+.hero-content{
+  position:relative;
+  z-index:10;
+  width:min(800px,90%);
+}
+
+.hero-flower{
+  font-size:36px;
+  color:var(--maroon);
+}
+
+.hero h1{
+  margin:22px 0;
+  font:400 clamp(65px,14vw,130px)/.85 "Great Vibes",cursive;
+  color:var(--maroon);
+}
+
+.hero-sub{
+  font-size:19px;
+  color:#654f50;
+}
+
+.scroll{
+  display:inline-flex;
+  flex-direction:column;
+  gap:8px;
+  margin-top:42px;
+  color:var(--maroon);
+  text-decoration:none;
+  font:500 8px "DM Sans",sans-serif;
+  letter-spacing:3px;
+}
+
+.scroll span{font-size:18px}
+
+.invite{
+  padding:120px 20px;
+  text-align:center;
+  background:var(--ivory);
+}
+
+.invite-card{
+  max-width:850px;
+  margin:auto;
+  padding:80px 35px;
+  border:1px solid rgba(189,139,77,.5);
+  background:#fffdf9;
+}
+
+.arabic{
+  font-size:34px;
+  color:var(--maroon);
+  margin:20px 0;
+}
+
+.invite-card p{
+  max-width:620px;
+  margin:25px auto 0;
+  font-size:19px;
+  line-height:1.8;
+  color:#67585a;
+}
+
+.names{
+  margin-top:28px;
+  font-size:clamp(44px,8vw,78px);
+  color:var(--maroon);
+  line-height:.9;
+}
+
+.names .and{
+  display:block;
+  margin:14px 0;
+  color:var(--gold);
+  font:400 .45em "Great Vibes",cursive;
+}
+
+.people{
+  padding:120px 20px;
+  background:#f4e5dc;
+}
+
+.heading{text-align:center;margin-bottom:70px}
+
+.people-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+}
+
+.person{text-align:center}
+
+.photo{
+  width:min(390px,100%);
+  aspect-ratio:4/5;
+  margin:auto;
+  overflow:hidden;
+  border-radius:48% 48% 4px 4px;
+  border:1px solid var(--gold);
+  background:#e6d6cc;
+}
+
+.photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.person-role{
+  margin-top:25px;
+  font:500 8px "DM Sans",sans-serif;
+  text-transform:uppercase;
+  letter-spacing:4px;
+  color:var(--gold);
+}
+
+.person-name{
+  margin-top:10px;
+  color:var(--maroon);
+  font-size:clamp(34px,5vw,52px);
+}
+
+.person-note{
+  margin-top:12px;
+  font-size:17px;
+  color:var(--muted);
+  line-height:1.5;
+}
+
+.date-section{
+  padding:125px 20px;
+  background:var(--maroon);
+  color:white;
+  text-align:center;
+}
+
+.date-big{
+  font-size:clamp(65px,13vw,140px);
+  margin:25px 0;
+  color:#fff7ef;
+}
+
+.date-sub{
+  font:500 9px "DM Sans",sans-serif;
+  letter-spacing:5px;
+  color:#eacaa0;
+}
+
+.events{
+  padding:120px 20px;
+  background:var(--ivory);
+}
+
+.event-grid{
+  max-width:950px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+}
+
+.event-card{
+  padding:55px 35px;
+  text-align:center;
+  border:1px solid rgba(189,139,77,.45);
+  background:#fffaf5;
+}
+
+.event-icon{
+  width:62px;
+  height:62px;
+  border-radius:50%;
+  margin:0 auto 24px;
+  border:1px solid var(--gold);
+  display:grid;
+  place-items:center;
+  color:var(--maroon);
+  font-size:25px;
+}
+
+.event-card h3{
+  font-size:38px;
+  color:var(--maroon);
+  font-weight:500;
+}
+
+.event-date{
+  margin-top:12px;
+  font:500 10px "DM Sans",sans-serif;
+  letter-spacing:2px;
+  color:var(--gold);
+}
+
+.event-card p{
+  margin-top:20px;
+  font-size:18px;
+  line-height:1.7;
+  color:var(--muted);
+}
+
+.rsvp{
+  padding:120px 20px;
+  text-align:center;
+  background:#ead4ca;
+}
+
+.rsvp p{
+  max-width:600px;
+  margin:25px auto;
+  font-size:19px;
+  line-height:1.8;
+  color:#665455;
+}
+
+.btn{
+  display:inline-block;
+  padding:15px 30px;
+  margin-top:20px;
+  background:var(--maroon);
+  color:#fff;
+  text-decoration:none;
+  font:500 9px "DM Sans",sans-serif;
+  letter-spacing:2px;
+}
+
+.footer{
+  min-height:75vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:linear-gradient(135deg,var(--maroon-dark),var(--maroon));
+  color:white;
+  padding:80px 20px;
+}
+
+.footer h2{
+  font:400 clamp(65px,12vw,120px)/.9 "Great Vibes",cursive;
+  color:#fff2e6;
+  margin:25px 0;
+}
+
+.footer p{
+  font-size:19px;
+  line-height:1.7;
+  color:#ead6d1;
+}
+
+.footer-date{
+  margin-top:28px;
+  font:500 9px "DM Sans",sans-serif;
+  letter-spacing:4px;
+  color:#e8c69b;
+}
+
+#musicButton{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:9500;
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  border:1px solid var(--gold);
+  background:#fffaf5;
+  color:var(--maroon);
+  display:none;
+  cursor:pointer;
+}
+
+@media(max-width:700px){
+  .people-grid,
+  .event-grid{
+    grid-template-columns:1fr;
+  }
+
+  .invite-card{
+    padding:65px 24px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="petals"></div>
+
+<!-- OPENING -->
+<div id="opening">
+
+  <div class="opening-scene">
+
+    <div class="mini-flower">✿</div>
+
+    <div class="opening-kicker">
+      A Kerala Wedding Celebration
+    </div>
+
+    <div class="opening-script">
+      A Beautiful Beginning
+    </div>
+
+    <div class="opening-copy">
+      Where love blossoms,<br>
+      blessings surround us,<br>
+      and two families become one.
+    </div>
+
+    <div class="opening-date">
+      20 · 21 DECEMBER · 2026
+    </div>
+
+    <!-- IMPORTANT: normal button, no inline JS -->
+    <button id="enterInvitation" type="button">
+      Enter Invitation
+    </button>
+
+  </div>
+</div>
+
+<!-- MUSIC -->
+<audio id="music" loop preload="auto">
+  <source src="assets/wedding-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" type="button">♫</button>
+
+
+<!-- HERO -->
+<section class="hero">
+
+  <div class="hero-content">
+
+    <div class="hero-flower">❀</div>
+
+    <div class="eyebrow">
+      With the blessings of Allah
+    </div>
+
+    <h1>
+      Our New Beginning
+    </h1>
+
+    <div class="hero-sub">
+      A celebration of love, family and a beautiful journey ahead
+    </div>
+
+    <a href="#invitation" class="scroll">
+      SCROLL TO BEGIN
+      <span>⌄</span>
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- INVITATION -->
+<section class="invite" id="invitation">
+
+  <div class="invite-card">
+
+    <div class="eyebrow">
+      In the name of Allah, the Most Gracious, the Most Merciful
+    </div>
+
+    <div class="arabic">
+      بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+    </div>
+
+    <div class="gold-rule"></div>
+
+    <div class="eyebrow">
+      We cordially invite you to the wedding celebration of
+    </div>
+
+    <!-- BRIDE FIRST -->
+    <div class="names">
+      Fathima Zahra
+      <span class="and">and</span>
+      Rayyan Kareem
+    </div>
+
+    <p>
+      Your presence and prayers will make our special day
+      even more meaningful. We would be honoured to celebrate
+      this beautiful beginning with you.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- COUPLE -->
+<section class="people">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <div class="eyebrow">
+        The Couple
+      </div>
+
+      <h2 class="title">
+        Two Hearts,<br>
+        One Journey
+      </h2>
+
+    </div>
+
+    <div class="people-grid">
+
+      <!-- BRIDE FIRST -->
+      <article class="person">
+
+        <div class="photo">
+          <img src="assets/bride.png" alt="Bride">
+        </div>
+
+        <div class="person-role">
+          The Bride
+        </div>
+
+        <div class="person-name">
+          Fathima Zahra
+        </div>
+
+        <div class="person-note">
+          A heart full of dreams,<br>
+          a soul full of grace.
+        </div>
+
+      </article>
+
+      <!-- GROOM SECOND -->
+      <article class="person">
+
+        <div class="photo">
+          <img src="assets/groom.png" alt="Groom">
+        </div>
+
+        <div class="person-role">
+          The Groom
+        </div>
+
+        <div class="person-name">
+          Rayyan Kareem
+        </div>
+
+        <div class="person-note">
+          A heart full of faith,<br>
+          a soul full of kindness.
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SAVE THE DATE -->
+<section class="date-section">
+
+  <div class="eyebrow" style="color:#eacaa0">
+    Save The Date
+  </div>
+
+  <div class="date-big">
+    20 · 12 · 2026
+  </div>
+
+  <div class="date-sub">
+    A DAY TO REMEMBER · A LIFETIME TO CHERISH
+  </div>
+
+</section>
+
+
+<!-- EVENTS -->
+<section class="events">
+
+  <div class="heading">
+
+    <div class="eyebrow">
+      The Celebration
+    </div>
+
+    <h2 class="title">
+      Wedding Events
+    </h2>
+
+  </div>
+
+  <div class="event-grid">
+
+    <article class="event-card">
+
+      <div class="event-icon">☾</div>
+
+      <h3>Nikah</h3>
+
+      <div class="event-date">
+        20 DECEMBER 2026 · AFTER ASR
+      </div>
+
+      <p>
+        Kulangara Juma Masjid<br>
+        Kerala, India
+      </p>
+
+    </article>
+
+
+    <article class="event-card">
+
+      <div class="event-icon">❀</div>
+
+      <h3>Reception</h3>
+
+      <div class="event-date">
+        21 DECEMBER 2026 · 7:00 PM
+      </div>
+
+      <p>
+        Grand Malabar Convention Centre<br>
+        Kerala, India
+      </p>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- RSVP -->
+<section class="rsvp">
+
+  <div class="eyebrow">
+    We Would Love To Celebrate With You
+  </div>
+
+  <h2 class="title">
+    Join Us
+  </h2>
+
+  <div class="gold-rule"></div>
+
+  <p>
+    Your presence, blessings and prayers are the most precious
+    gifts we could ask for. Come celebrate this beautiful day with us.
+  </p>
+
+  <a class="btn" href="https://wa.me/919876543210" target="_blank">
+    CONFIRM YOUR PRESENCE
+  </a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div>
+
+    <div class="eyebrow" style="color:#e8c69b">
+      Beginning of a Lifetime
+    </div>
+
+    <h2>
+      Fathima Zahra<br>
+      &amp;<br>
+      Rayyan Kareem
+    </h2>
+
+    <p>
+      May Allah bless our journey<br>
+      with love, mercy and barakah.
+    </p>
+
+    <div class="footer-date">
+      20 · 21 DECEMBER · 2026
+    </div>
+
+  </div>
+
+</footer>
+
+
+<script>
+/*
+  IMPORTANT:
+  This script waits until the page is fully loaded.
+  The opening button is then connected using addEventListener.
+*/
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const opening = document.getElementById("opening");
+  const enterButton = document.getElementById("enterInvitation");
+  const music = document.getElementById("music");
+  const musicButton = document.getElementById("musicButton");
+  const petals = document.getElementById("petals");
+
+  /* Create petals */
+  for (let i = 0; i < 28; i++) {
+
+    const petal = document.createElement("span");
+
+    petal.className = "petal";
+
+    petal.style.left = Math.random() * 100 + "%";
+
+    petal.style.animationDuration =
+      (7 + Math.random() * 8) + "s";
+
+    petal.style.animationDelay =
+      Math.random() * 8 + "s";
+
+    petal.style.opacity =
+      0.35 + Math.random() * 0.45;
+
+    petals.appendChild(petal);
+  }
+
+
+  /* OPEN INVITATION BUTTON */
+  enterButton.addEventListener("click", function () {
+
+    /* This definitely removes the opening screen */
+    opening.classList.add("opened");
+
+    /* Show music button */
+    musicButton.style.display = "block";
+
+    /* Try to start music */
+    music.play().catch(function () {
+      /* Mobile browsers may block autoplay */
+    });
+
+  });
+
+
+  /* MUSIC BUTTON */
+  musicButton.addEventListener("click", function () {
+
+    if (music.paused) {
+
+      music.play().then(function () {
+        musicButton.textContent = "♫";
+      }).catch(function () {});
+
+    } else {
+
+      music.pause();
+
+      musicButton.textContent = "×";
+
+    }
+
+  });
+
+});
+</script>
+
+</body>
+</html>
