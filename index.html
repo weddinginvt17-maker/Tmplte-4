@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kerala Wedding Invitation</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&family=Great+Vibes&display=swap');
+
+:root{
+    --ivory:#fbf4eb;
+    --cream:#f5e8dc;
+    --rose:#d58b91;
+    --rose-light:#eab7b5;
+    --maroon:#75333f;
+    --maroon-dark:#4e2029;
+    --gold:#bd8b4d;
+    --ink:#382c2d;
+    --muted:#806c6d;
+}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:"Cormorant Garamond",serif;
+    overflow-x:hidden;
+}
+
+button,
+a{
+    font:inherit;
+}
+
+
+/* =====================================================
+   FALLING PETALS
+===================================================== */
+
+#petals{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:1000;
+    overflow:hidden;
+}
+
+.petal{
+    position:absolute;
+    top:-50px;
+
+    width:12px;
+    height:18px;
+
+    border-radius:70% 30% 70% 30%;
+
+    background:var(--rose);
+
+    opacity:.7;
+
+    animation:
+        fallingPetal linear infinite;
+}
+
+@keyframes fallingPetal{
+
+    0%{
+        transform:
+            translate3d(0,-60px,0)
+            rotate(0deg);
+    }
+
+    25%{
+        transform:
+            translate3d(35px,25vh,0)
+            rotate(90deg);
+    }
+
+    50%{
+        transform:
+            translate3d(-25px,52vh,0)
+            rotate(180deg);
+    }
+
+    75%{
+        transform:
+            translate3d(30px,78vh,0)
+            rotate(270deg);
+    }
+
+    100%{
+        transform:
+            translate3d(-10px,110vh,0)
+            rotate(360deg);
+    }
+}
+
+
+/* =====================================================
+   OPENING SCREEN
+===================================================== */
+
+#opening{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:9999;
+
+    background:
+        radial-gradient(
+            circle at 50% 38%,
+            rgba(255,255,255,.8),
+            transparent 42%
+        ),
+
+        linear-gradient(
+            145deg,
+            #fff8f0,
+            #f1ddd4
+        );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    transition:
+        opacity 1.2s ease,
+        visibility 1.2s ease;
+}
+
+#opening.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+}
+
+
+.opening-scene{
+
+    width:min(92%,600px);
+
+    position:relative;
+}
+
+
+.mini-flower{
+
+    font-size:30px;
+
+    color:var(--gold);
+
+    margin-bottom:22px;
+}
+
+
+.opening-kicker{
+
+    font-family:"DM Sans",sans-serif;
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    font-size:9px;
+
+    color:var(--maroon);
+}
+
+
+.opening-script{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:
+        clamp(60px,14vw,110px);
+
+    line-height:.9;
+
+    color:var(--maroon);
+
+    margin:22px 0 12px;
+}
+
+
+.opening-copy{
+
+    font-size:20px;
+
+    line-height:1.6;
+
+    color:var(--muted);
+}
+
+
+.opening-date{
+
+    margin-top:28px;
+
+    font-family:"DM Sans",sans-serif;
+
+    font-size:9px;
+
+    letter-spacing:4px;
+
+    color:var(--gold);
+}
+
+
+.enter{
+
+    margin-top:35px;
+
+    border:1px solid var(--gold);
+
+    background:transparent;
+
+    color:var(--maroon);
+
+    padding:13px 28px;
+
+    text-transform:uppercase;
+
+    letter-spacing:3px;
+
+    font:
+        500 9px "DM Sans",sans-serif;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+
+.enter:hover{
+
+    background:var(--maroon);
+
+    color:white;
+}
+
+
+/* Floral decoration */
+
+.flower-corner{
+
+    position:absolute;
+
+    width:160px;
+
+    height:160px;
+
+    opacity:.75;
+}
+
+.flower-corner:before,
+.flower-corner:after{
+
+    content:"✿";
+
+    position:absolute;
+
+    color:var(--rose);
+
+    font-size:55px;
+}
+
+.flower-corner:before{
+
+    left:0;
+    top:0;
+}
+
+.flower-corner:after{
+
+    right:0;
+    bottom:0;
+
+    color:var(--gold);
+
+    font-size:35px;
+}
+
+.fc-left{
+
+    left:-50px;
+    top:0;
+}
+
+.fc-right{
+
+    right:-50px;
+    bottom:0;
+
+    transform:rotate(180deg);
+}
+
+
+/* =====================================================
+   COMMON
+===================================================== */
+
+section{
+
+    position:relative;
+}
+
+
+.container{
+
+    width:min(1080px,90%);
+
+    margin:auto;
+}
+
+
+.eyebrow{
+
+    font:
+        500 9px "DM Sans",sans-serif;
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    color:var(--gold);
+}
+
+
+.title{
+
+    color:var(--maroon);
+
+    font-weight:500;
+
+    font-size:
+        clamp(42px,8vw,78px);
+
+    line-height:.95;
+}
+
+
+.gold-rule{
+
+    width:80px;
+
+    height:1px;
+
+    background:var(--gold);
+
+    margin:25px auto;
+}
+
+
+/* =====================================================
+   KERALA HERO
+===================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    background:
+
+        linear-gradient(
+            rgba(255,247,238,.48),
+            rgba(255,247,238,.84)
+        ),
+
+        radial-gradient(
+            ellipse at 50% 72%,
+            #e7b9a7 0 12%,
+            transparent 38%
+        ),
+
+        linear-gradient(
+            180deg,
+            #f8eee7 0%,
+            #f1d8cb 58%,
+            #d9b5a1 100%
+        );
+}
+
+
+.hero:before{
+
+    content:"";
+
+    position:absolute;
+
+    width:115%;
+
+    height:31%;
+
+    bottom:-8%;
+
+    left:-8%;
+
+    background:#7b6a53;
+
+    border-radius:
+        50% 50% 0 0 /
+        35% 35% 0 0;
+
+    opacity:.32;
+}
+
+
+.hero:after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        radial-gradient(
+            ellipse at 10% 70%,
+            rgba(49,75,44,.5) 0 7%,
+            transparent 8%
+        ),
+
+        radial-gradient(
+            ellipse at 88% 68%,
+            rgba(49,75,44,.45) 0 8%,
+            transparent 9%
+        );
+}
+
+
+/* Kerala palm silhouettes */
+
+.palm{
+
+    position:absolute;
+
+    bottom:8%;
+
+    width:190px;
+
+    height:290px;
+
+    opacity:.35;
+}
+
+.palm.left{
+
+    left:0;
+
+    transform:rotate(-15deg);
+}
+
+.palm.right{
+
+    right:0;
+
+    transform:
+        scaleX(-1)
+        rotate(-15deg);
+}
+
+.palm:before{
+
+    content:"";
+
+    position:absolute;
+
+    width:9px;
+
+    height:240px;
+
+    background:#526247;
+
+    left:50%;
+
+    bottom:0;
+
+    transform:rotate(-8deg);
+
+    border-radius:10px;
+}
+
+.palm:after{
+
+    content:"☘";
+
+    position:absolute;
+
+    font-size:180px;
+
+    color:#536348;
+
+    left:-5px;
+
+    top:-10px;
+}
+
+
+.hero-content{
+
+    position:relative;
+
+    z-index:5;
+
+    width:min(800px,90%);
+}
+
+
+.hero-flower{
+
+    font-size:36px;
+
+    color:var(--maroon);
+
+    margin-bottom:24px;
+}
+
+
+.hero h1{
+
+    margin:22px 0;
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:
+        clamp(65px,14vw,130px);
+
+    font-weight:400;
+
+    color:var(--maroon);
+
+    line-height:.85;
+}
+
+
+.hero-sub{
+
+    font-size:19px;
+
+    color:#654f50;
+}
+
+
+.scroll{
+
+    display:inline-flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+    margin-top:42px;
+
+    font:
+        500 8px "DM Sans",sans-serif;
+
+    letter-spacing:3px;
+
+    color:var(--maroon);
+}
+
+
+.scroll span{
+
+    font-size:18px;
+}
+
+
+/* =====================================================
+   INVITATION
+===================================================== */
+
+.invite{
+
+    padding:120px 20px;
+
+    text-align:center;
+
+    background:var(--ivory);
+}
+
+
+.invite-card{
+
+    max-width:850px;
+
+    margin:auto;
+
+    padding:80px 35px;
+
+    position:relative;
+
+    border:
+        1px solid rgba(189,139,77,.5);
+
+    background:
+        rgba(255,253,249,.65);
+}
+
+
+.invite-card:before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:14px;
+
+    border:
+        1px solid rgba(189,139,77,.28);
+
+    pointer-events:none;
+}
+
+
+.arabic{
+
+    font-size:34px;
+
+    color:var(--maroon);
+
+    margin:18px 0;
+}
+
+
+.invite-card p{
+
+    max-width:620px;
+
+    margin:25px auto 0;
+
+    font-size:19px;
+
+    line-height:1.8;
+
+    color:#67585a;
+}
+
+
+.names{
+
+    margin:28px 0 0;
+
+    font-size:
+        clamp(44px,8vw,78px);
+
+    color:var(--maroon);
+
+    line-height:.9;
+}
+
+
+.names .and{
+
+    display:block;
+
+    font-family:"Great Vibes",cursive;
+
+    color:var(--gold);
+
+    font-size:.45em;
+
+    margin:14px 0;
+}
+
+
+/* =====================================================
+   BRIDE / GROOM
+===================================================== */
+
+.people{
+
+    padding:120px 20px;
+
+    background:#f4e5dc;
+}
+
+
+.heading{
+
+    text-align:center;
+
+    margin-bottom:70px;
+}
+
+
+.people-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+}
+
+
+.person{
+
+    text-align:center;
+}
+
+
+.photo{
+
+    position:relative;
+
+    width:min(390px,100%);
+
+    aspect-ratio:4/5;
+
+    margin:auto;
+
+    overflow:hidden;
+
+    border-radius:
+        48% 48% 4px 4px;
+
+    border:
+        1px solid var(--gold);
+
+    background:#e6d6cc;
+}
+
+
+.photo img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:
+        transform 1s ease;
+}
+
+
+.photo:hover img{
+
+    transform:scale(1.04);
+}
+
+
+.photo:after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:12px;
+
+    border:
+        1px solid rgba(255,255,255,.7);
+
+    border-radius:
+        44% 44% 2px 2px;
+}
+
+
+.person-role{
+
+    margin-top:25px;
+
+    font:
+        500 8px "DM Sans",sans-serif;
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    color:var(--gold);
+}
+
+
+.person-name{
+
+    margin-top:10px;
+
+    color:var(--maroon);
+
+    font-size:
+        clamp(34px,5vw,52px);
+}
+
+
+.person-note{
+
+    margin-top:12px;
+
+    font-size:17px;
+
+    color:var(--muted);
+
+    line-height:1.5;
+}
+
+
+/* =====================================================
+   SAVE THE DATE
+===================================================== */
+
+.date-section{
+
+    padding:125px 20px;
+
+    background:var(--maroon);
+
+    color:#fff;
+
+    text-align:center;
+
+    overflow:hidden;
+}
+
+
+.date-section:before,
+.date-section:after{
+
+    content:"✿";
+
+    position:absolute;
+
+    color:
+        rgba(234,183,181,.25);
+
+    font-size:190px;
+}
+
+
+.date-section:before{
+
+    left:3%;
+
+    top:10%;
+}
+
+
+.date-section:after{
+
+    right:3%;
+
+    bottom:5%;
+}
+
+
+.date-big{
+
+    font-size:
+        clamp(65px,13vw,140px);
+
+    font-weight:500;
+
+    margin:25px 0;
+
+    color:#fff7ef;
+}
+
+
+.date-sub{
+
+    font:
+        500 9px "DM Sans",sans-serif;
+
+    letter-spacing:5px;
+
+    color:#eacaa0;
+}
+
+
+/* =====================================================
+   EVENTS
+===================================================== */
+
+.events{
+
+    padding:120px 20px;
+
+    background:var(--ivory);
+}
+
+
+.event-grid{
+
+    max-width:950px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:35px;
+}
+
+
+.event-card{
+
+    padding:55px 35px;
+
+    text-align:center;
+
+    border:
+        1px solid rgba(189,139,77,.45);
+
+    background:#fffaf5;
+
+    position:relative;
+}
+
+
+.event-icon{
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:50%;
+
+    margin:0 auto 24px;
+
+    border:
+        1px solid var(--gold);
+
+    display:grid;
+
+    place-items:center;
+
+    color:var(--maroon);
+
+    font-size:25px;
+}
+
+
+.event-card h3{
+
+    font-size:38px;
+
+    color:var(--maroon);
+
+    font-weight:500;
+}
+
+
+.event-date{
+
+    margin-top:12px;
+
+    font:
+        500 10px "DM Sans",sans-serif;
+
+    letter-spacing:2px;
+
+    color:var(--gold);
+}
+
+
+.event-card p{
+
+    margin-top:20px;
+
+    font-size:18px;
+
+    line-height:1.7;
+
+    color:var(--muted);
+}
+
+
+/* =====================================================
+   RSVP
+===================================================== */
+
+.rsvp{
+
+    padding:120px 20px;
+
+    text-align:center;
+
+    background:#ead4ca;
+}
+
+
+.rsvp p{
+
+    max-width:600px;
+
+    margin:25px auto;
+
+    font-size:19px;
+
+    line-height:1.8;
+
+    color:#665455;
+}
+
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 30px;
+
+    margin-top:20px;
+
+    background:var(--maroon);
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font:
+        500 9px "DM Sans",sans-serif;
+
+    letter-spacing:2px;
+
+    border:
+        1px solid var(--maroon);
+
+    transition:.3s;
+}
+
+
+.btn:hover{
+
+    background:transparent;
+
+    color:var(--maroon);
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer{
+
+    min-height:75vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--maroon-dark),
+            var(--maroon)
+        );
+
+    color:#fff;
+
+    padding:80px 20px;
+}
+
+
+.footer h2{
+
+    font-family:"Great Vibes",cursive;
+
+    font-weight:400;
+
+    font-size:
+        clamp(65px,12vw,120px);
+
+    color:#fff2e6;
+
+    line-height:.9;
+
+    margin:25px 0;
+}
+
+
+.footer p{
+
+    font-size:19px;
+
+    line-height:1.7;
+
+    color:#ead6d1;
+}
+
+
+.footer-date{
+
+    margin-top:28px;
+
+    font:
+        500 9px "DM Sans",sans-serif;
+
+    letter-spacing:4px;
+
+    color:#e8c69b;
+}
+
+
+/* =====================================================
+   MUSIC
+===================================================== */
+
+#musicButton{
+
+    position:fixed;
+
+    right:18px;
+
+    bottom:18px;
+
+    z-index:3000;
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    border:
+        1px solid var(--gold);
+
+    background:#fffaf5;
+
+    color:var(--maroon);
+
+    display:none;
+
+    cursor:pointer;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:700px){
+
+    .flower-corner{
+
+        display:none;
+    }
+
+    .people-grid,
+    .event-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .people-grid{
+
+        gap:65px;
+    }
+
+    .invite-card{
+
+        padding:65px 24px;
+    }
+
+    .palm{
+
+        opacity:.22;
+
+        transform:scale(.7);
+    }
+
+    .palm.right{
+
+        transform:
+            scaleX(-1)
+            scale(.7);
+    }
+
+    .hero h1{
+
+        font-size:78px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     FALLING PETALS
+===================================================== -->
+
+<div id="petals"></div>
+
+
+<!-- =====================================================
+     NEW OPENING
+===================================================== -->
+
+<div id="opening">
+
+    <div class="flower-corner fc-left"></div>
+
+    <div class="flower-corner fc-right"></div>
+
+
+    <div class="opening-scene">
+
+        <div class="mini-flower">
+            ✿
+        </div>
+
+
+        <div class="opening-kicker">
+            A Kerala Wedding Celebration
+        </div>
+
+
+        <div class="opening-script">
+            A Beautiful Beginning
+        </div>
+
+
+        <div class="opening-copy">
+
+            Where love blossoms,
+            <br>
+
+            blessings surround us,
+
+            <br>
+
+            and two families become one.
+
+        </div>
+
+
+        <div class="opening-date">
+
+            20 · 21 DECEMBER · 2026
+
+        </div>
+
+
+        <button
+            class="enter"
+            onclick="enterInvitation()"
+        >
+
+            Enter Invitation
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     MUSIC
+===================================================== -->
+
+<audio
+    id="music"
+    loop
+>
+
+    <source
+        src="assets/wedding-music.mp3"
+        type="audio/mpeg"
+    >
+
+</audio>
+
+
+<button
+    id="musicButton"
+    onclick="toggleMusic()"
+>
+
+    ♫
+
+</button>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero">
+
+
+    <div class="palm left"></div>
+
+    <div class="palm right"></div>
+
+
+    <div class="hero-content">
+
+
+        <div class="hero-flower">
+
+            ❀
+
+        </div>
+
+
+        <div class="eyebrow">
+
+            With the blessings of Allah
+
+        </div>
+
+
+        <h1>
+
+            Our New Beginning
+
+        </h1>
+
+
+        <div class="hero-sub">
+
+            A celebration of love,
+            family and a beautiful
+            journey ahead
+
+        </div>
+
+
+        <a
+            href="#invitation"
+            class="scroll"
+        >
+
+            SCROLL TO BEGIN
+
+            <span>⌄</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     INVITATION
+===================================================== -->
+
+<section
+    class="invite"
+    id="invitation"
+>
+
+
+    <div class="invite-card">
+
+
+        <div class="eyebrow">
+
+            In the name of Allah,
+            the Most Gracious,
+            the Most Merciful
+
+        </div>
+
+
+        <div class="arabic">
+
+            بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+
+        </div>
+
+
+        <div class="gold-rule"></div>
+
+
+        <div class="eyebrow">
+
+            We cordially invite you
+            to the wedding celebration of
+
+        </div>
+
+
+        <!-- BRIDE FIRST -->
+
+        <div class="names">
+
+            Fathima Zahra
+
+            <span class="and">
+
+                and
+
+            </span>
+
+            Rayyan Kareem
+
+        </div>
+
+
+        <p>
+
+            Your presence and prayers
+            will make our special day
+            even more meaningful.
+
+            We would be honoured to
+            celebrate this beautiful
+            beginning with you.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     BRIDE & GROOM
+===================================================== -->
+
+<section class="people">
+
+
+    <div class="container">
+
+
+        <div class="heading">
+
+
+            <div class="eyebrow">
+
+                The Couple
+
+            </div>
+
+
+            <h2 class="title">
+
+                Two Hearts,
+
+                <br>
+
+                One Journey
+
+            </h2>
+
+        </div>
+
+
+
+        <div class="people-grid">
+
+
+            <!-- BRIDE FIRST -->
+
+            <article class="person">
+
+
+                <div class="photo">
+
+
+                    <img
+                        src="assets/bride.png"
+                        alt="Bride - Fathima Zahra"
+                    >
+
+                </div>
