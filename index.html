@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wedding Invitation</title>
+
+<style>
+
+/* =========================================================
+   KERALA FLORAL WEDDING — TEMPLATE 4
+   Ivory + Rose + Maroon + Antique Gold
+========================================================= */
+
+:root{
+    --ivory:#faf6ee;
+    --cream:#f3eadc;
+    --rose:#c78f8c;
+    --rose-light:#e8c8c0;
+    --maroon:#692f3b;
+    --maroon-dark:#43202a;
+    --gold:#b99a5b;
+    --gold-light:#ddc795;
+    --text:#403538;
+    --muted:#817276;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--ivory);
+    color:var(--text);
+    font-family:Georgia,"Times New Roman",serif;
+    overflow-x:hidden;
+}
+
+
+/* =========================================================
+   OPENING SCREEN
+========================================================= */
+
+#opening{
+    position:fixed;
+    inset:0;
+    z-index:99999;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+        radial-gradient(
+            circle at 50% 45%,
+            #fffdf8 0%,
+            #f9f0e5 55%,
+            #eadbd0 100%
+        );
+
+    transition:
+        opacity 1.5s ease,
+        visibility 1.5s ease;
+
+    overflow:hidden;
+}
+
+#opening.hide{
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+}
+
+
+/* =========================================================
+   FLORAL CORNERS
+========================================================= */
+
+.floral-corner{
+    position:absolute;
+    width:230px;
+    height:230px;
+    opacity:.75;
+}
+
+.floral-corner::before,
+.floral-corner::after{
+    content:"";
+    position:absolute;
+    border-radius:100% 0 100% 0;
+    border:1px solid rgba(105,47,59,.28);
+}
+
+.floral-corner::before{
+    width:120px;
+    height:210px;
+    transform:rotate(35deg);
+}
+
+.floral-corner::after{
+    width:80px;
+    height:150px;
+    transform:rotate(-25deg);
+}
+
+.corner-left{
+    left:-55px;
+    top:-40px;
+}
+
+.corner-right{
+    right:-55px;
+    bottom:-40px;
+    transform:rotate(180deg);
+}
+
+
+/* =========================================================
+   FALLING PETALS
+========================================================= */
+
+.petal{
+    position:absolute;
+    top:-50px;
+
+    width:11px;
+    height:16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--rose-light),
+            var(--rose)
+        );
+
+    border-radius:
+        100% 0 100% 0;
+
+    opacity:.75;
+
+    animation:
+        fall linear infinite;
+
+    pointer-events:none;
+}
+
+@keyframes fall{
+
+    0%{
+        transform:
+            translateY(-60px)
+            translateX(0)
+            rotate(0deg);
+        opacity:0;
+    }
+
+    10%{
+        opacity:.8;
+    }
+
+    50%{
+        transform:
+            translateY(50vh)
+            translateX(70px)
+            rotate(180deg);
+    }
+
+    100%{
+        transform:
+            translateY(115vh)
+            translateX(-80px)
+            rotate(360deg);
+        opacity:0;
+    }
+}
+
+
+/* different petals */
+
+.p1{
+    left:5%;
+    animation-duration:8s;
+    animation-delay:0s;
+}
+
+.p2{
+    left:13%;
+    animation-duration:11s;
+    animation-delay:2s;
+}
+
+.p3{
+    left:23%;
+    animation-duration:9s;
+    animation-delay:4s;
+}
+
+.p4{
+    left:34%;
+    animation-duration:12s;
+    animation-delay:1s;
+}
+
+.p5{
+    left:47%;
+    animation-duration:8s;
+    animation-delay:3s;
+}
+
+.p6{
+    left:58%;
+    animation-duration:10s;
+    animation-delay:5s;
+}
+
+.p7{
+    left:69%;
+    animation-duration:12s;
+    animation-delay:2s;
+}
+
+.p8{
+    left:79%;
+    animation-duration:9s;
+    animation-delay:4s;
+}
+
+.p9{
+    left:90%;
+    animation-duration:11s;
+    animation-delay:1s;
+}
+
+
+/* =========================================================
+   OPENING CONTENT
+========================================================= */
+
+.opening-content{
+    position:relative;
+    z-index:10;
+    width:min(90%,600px);
+    padding:40px 20px;
+}
+
+
+/* tiny decorative flower */
+
+.flower-symbol{
+    width:52px;
+    height:52px;
+    margin:0 auto 30px;
+
+    border-radius:50%;
+
+    border:
+        1px solid var(--gold);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:var(--maroon);
+
+    font-size:22px;
+
+    position:relative;
+}
+
+.flower-symbol::before,
+.flower-symbol::after{
+    content:"";
+
+    position:absolute;
+
+    width:18px;
+    height:18px;
+
+    border:
+        1px solid var(--rose);
+
+    border-radius:100% 0 100% 0;
+}
+
+.flower-symbol::before{
+    transform:rotate(45deg);
+}
+
+.flower-symbol::after{
+    transform:rotate(-45deg);
+}
+
+
+/* opening line */
+
+.opening-small{
+    font-family:Arial,sans-serif;
+    font-size:8px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    color:var(--muted);
+}
+
+
+/* Bismillah */
+
+.bismillah{
+    margin-top:28px;
+
+    font-size:
+        clamp(24px,6vw,34px);
+
+    color:var(--maroon);
+
+    line-height:1.8;
+}
+
+.b
